@@ -1,0 +1,26 @@
+\documentclass{mmebernatchez}
+\lecon{1.1}\titrelecon{La cellule et la division cellulaire}\typedoc{Notes de cours}\credit{}
+\begin{document}
+
+
+\begin{aretenir}
+La \textbf{cellule} est l'unité de base de la vie. Organites importants : \textbf{noyau} (contient l'ADN, contrôle la cellule), \textbf{membrane cellulaire} (contrôle les entrées et sorties), \textbf{cytoplasme}, \textbf{mitochondries} (respiration cellulaire, énergie), \textbf{ribosomes} (fabrication des protéines), et chez les végétaux : \textbf{paroi cellulaire}, \textbf{chloroplastes} (photosynthèse) et grande \textbf{vacuole}.
+\end{aretenir}
+\begin{aretenir}[Le cycle cellulaire]
+Les cellules se divisent pour la \textbf{croissance}, la \textbf{réparation} des tissus et le \textbf{remplacement} des cellules usées.
+\begin{itemize}[itemsep=0pt]
+\item \textbf{Interphase} : la cellule grandit et \textbf{copie son ADN} (la plus longue étape).
+\item \textbf{Mitose} : division du noyau en 4 phases : \textbf{prophase} (les chromosomes se condensent), \textbf{métaphase} (ils s'alignent au centre), \textbf{anaphase} (les chromatides se séparent vers les pôles), \textbf{télophase} (deux noyaux se forment).
+\item \textbf{Cytocinèse} : division du cytoplasme ; on obtient deux cellules filles \textbf{identiques}.
+\end{itemize}
+\end{aretenir}
+\begin{center}\begin{tikzpicture}[scale=0.85,every node/.style={font=\small}]\foreach \x/\t in {0/Interphase,2.6/Prophase,5.2/Métaphase,7.8/Anaphase,10.4/Télophase}{\draw[thick,rounded corners] (\x,0) ellipse (1 and 0.8);\node[below] at (\x,-0.9){\t};}
+\draw[fill=gray!30] (0,0) circle (0.35);\draw[red,thick] (2.4,0.2)--(2.7,-0.2) (2.6,0.25)--(2.5,-0.25) (2.8,0.1)--(2.9,-0.2);
+\foreach \y in {-0.3,0,0.3}{\draw[red,thick] (5.1,\y)--(5.3,\y);}\draw[gray,dashed] (5.2,-0.7)--(5.2,0.7);
+\foreach \y in {-0.25,0.05,0.35}{\draw[red,thick] (7.3,\y-0.05)--(7.45,\y+0.05);\draw[red,thick] (8.3,\y-0.05)--(8.15,\y+0.05);}
+\draw[thick] (10.4,0.8)--(10.4,-0.8);\draw[fill=gray!30] (9.9,0) circle (0.25);\draw[fill=gray!30] (10.9,0) circle (0.25);\end{tikzpicture}\end{center}
+\begin{exemple}[Le cancer]
+Qu'est-ce que le cancer ? Nomme deux facteurs de risque.
+\rep{35pt}{Une maladie où des cellules se divisent de façon incontrôlée et forment une tumeur, parfois envahissante (métastases). Facteurs : tabac, rayons UV, certains virus, alcool, hérédité, polluants.}
+\end{exemple}
+\end{document}

@@ -1,0 +1,17 @@
+\documentclass{mmebernatchez}
+\lecon{4.5}\titrelecon{Les lentilles}\typedoc{Notes de cours}\credit{}
+\begin{document}
+
+
+\begin{aretenir}
+Une lentille \textbf{convergente} (convexe, plus épaisse au centre) fait converger les rayons parallèles au foyer F$'$. Une lentille \textbf{divergente} (concave) les fait diverger ; elle donne toujours une image plus petite, droite et virtuelle.\par
+\textbf{Rayons principaux (lentille convergente) :} 1. parallèle à l'axe, il passe ensuite par F$'$ ; 2. passant par le centre optique, il n'est pas dévié ; 3. passant par F, il ressort parallèle.\par
+\textbf{Équation des lentilles minces :} $\dfrac1f=\dfrac1{d_o}+\dfrac1{d_i}$ \qquad \textbf{Grandissement :} $M=\dfrac{h_i}{h_o}=-\dfrac{d_i}{d_o}$\par
+Conventions : $d_i>0$ : image réelle (de l'autre côté de la lentille) ; $d_i<0$ : image virtuelle ; $M<0$ : image renversée.
+\end{aretenir}
+\begin{exemple}[Diagramme et calcul]
+Un objet de 2~cm est à 16~cm d'une lentille convergente de distance focale 6~cm. Trouve la position, la taille et les caractéristiques de l'image.
+\begin{center}\begin{tikzpicture}[scale=0.55,every node/.style={font=\scriptsize}]\draw[gray] (-6.5,0)--(8.5,0);\draw[thick,<->] (0,-2.2)--(0,2.2);\fill (3,0) circle (2pt) node[below]{F'};\fill (-3,0) circle (2pt) node[below]{F};\fill (6,0) circle (2pt) node[below]{2F'};\fill (-6,0) circle (2pt) node[below]{2F};\draw[->,very thick,black] (-8,0)--(-8,1.2);\ifenseignant\draw[reponse] (-8,1.2)--(0,1.2)--(4.8,-0.72);\draw[reponse] (-8,1.2)--(4.8,-0.72);\draw[->,very thick,reponse] (4.8,0)--(4.8,-0.72);\fi\end{tikzpicture}\end{center}
+\rep{35pt}{$\frac1{d_i}=\frac16-\frac1{16}=\frac{5}{48}$ ; $d_i=9{,}6$ cm \quad $M=-\frac{9{,}6}{16}=-0{,}6$ ; $h_i=-1{,}2$ cm\par Image réelle, renversée, plus petite (comme dans un appareil photo).}
+\end{exemple}
+\end{document}

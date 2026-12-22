@@ -1,0 +1,19 @@
+\documentclass{mmebernatchez}
+\lecon{2.5}\titrelecon{L'échelle de pH et les indicateurs}\typedoc{Notes de cours}\credit{}
+\begin{document}
+
+
+\begin{aretenir}
+L'\textbf{échelle de pH} va de 0 à 14. pH $<7$ : \textbf{acide} ; pH $=7$ : \textbf{neutre} ; pH $>7$ : \textbf{basique}.\par
+C'est une échelle \textbf{logarithmique} : une différence de 1 unité de pH correspond à une concentration en H$^+$ \textbf{10 fois} plus grande. Un pH de 3 est 10 fois plus acide qu'un pH de 4 et 100 fois plus acide qu'un pH de 5.
+\end{aretenir}
+\begin{center}\begin{tikzpicture}[scale=0.8,every node/.style={font=\small}]\shade[left color=red!70,right color=blue!60,middle color=green!50] (0,0) rectangle (14,0.6);\foreach \i in {0,...,14}{\draw (\i,0)--(\i,-0.15) node[below,font=\scriptsize]{\i};}\node[above] at (2,0.6){acide};\node[above] at (7,0.6){neutre};\node[above] at (12,0.6){basique};\foreach \x/\t in {1/acide gastrique,2.4/jus de citron,3/boisson gazeuse,5.6/pluie normale,7/eau pure,7.4/sang,8.3/bicarbonate,11/ammoniaque,13.5/débouche-tuyaux}{\draw[->] (\x,-0.9)--(\x,-0.6);}\end{tikzpicture}\end{center}
+\begin{center}\scriptsize acide gastrique (1) · citron (2,4) · boisson gazeuse (3) · pluie normale (5,6) · eau pure (7) · sang (7,4) · bicarbonate (8,3) · ammoniaque (11) · débouche-tuyaux (13,5)\end{center}
+\begin{aretenir}[Les indicateurs]
+Un \textbf{indicateur} change de couleur selon le pH : tournesol, phénolphtaléine (incolore en milieu acide, rose en milieu basique), bleu de bromothymol (jaune, vert, bleu), indicateur universel, jus de chou rouge.
+\end{aretenir}
+\begin{exemple}[Comparer]
+Une solution a un pH de 2 et une autre un pH de 5. Laquelle est la plus acide ? Combien de fois ?
+\rep{20pt}{pH 2 : $10^3=1000$ fois plus acide.}
+\end{exemple}
+\end{document}

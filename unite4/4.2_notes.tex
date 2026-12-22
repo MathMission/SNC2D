@@ -1,0 +1,20 @@
+\documentclass{mmebernatchez}
+\lecon{4.2}\titrelecon{La réflexion et les miroirs plans}\typedoc{Notes de cours}\credit{}
+\begin{document}
+
+
+\begin{aretenir}[Les lois de la réflexion]
+\begin{enumerate}[itemsep=0pt]
+\item L'angle d'incidence est égal à l'angle de réflexion : $\theta_i=\theta_r$ (mesurés à partir de la \textbf{normale}).
+\item Le rayon incident, le rayon réfléchi et la normale sont dans le même plan.
+\end{enumerate}
+\end{aretenir}
+\begin{center}\begin{tikzpicture}[scale=0.8,every node/.style={font=\small}]\draw[very thick] (0,-1.5)--(0,1.5);\foreach \y in {-1.4,-1.1,...,1.4}{\draw (0,\y)--(0.2,\y+0.15);}\draw[dashed] (0,0)--(-3,0) node[left]{normale};\draw[->,thick] (-3,2)--(0,0);\draw[->,thick,reponse] (0,0)--(-3,-2);\draw (-0.8,0) arc (180:146.3:0.8);\node at (-1.1,0.3){$\theta_i$};\draw (-0.8,0) arc (180:213.7:0.8);\node at (-1.1,-0.3){$\theta_r$};\end{tikzpicture}\end{center}
+\begin{aretenir}[L'image dans un miroir plan]
+Taille \blanc{2cm}{identique} ; orientation \blanc{2cm}{droite} (mais inversée gauche-droite) ; à la même distance derrière le miroir que l'objet devant ; image \blanc{2cm}{virtuelle} (on ne peut pas la projeter sur un écran). On utilise l'acronyme \textbf{GODT} : Grandeur, Orientation, Distance, Type.
+\end{aretenir}
+\begin{exemple}[Les angles]
+Un rayon frappe un miroir plan en faisant un angle de $25^\circ$ avec la surface du miroir. Quel est l'angle de réflexion ?
+\rep{15pt}{L'angle d'incidence est $90^\circ-25^\circ=65^\circ$ ; l'angle de réflexion est $65^\circ$.}
+\end{exemple}
+\end{document}

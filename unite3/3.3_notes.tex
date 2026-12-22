@@ -1,0 +1,22 @@
+\documentclass{mmebernatchez}
+\lecon{3.3}\titrelecon{Les preuves des changements climatiques}\typedoc{Notes de cours}\credit{}
+\begin{document}
+
+
+\begin{aretenir}
+Les scientifiques utilisent plusieurs sources de données :
+\begin{itemize}[itemsep=0pt]
+\item les \textbf{relevés de température} depuis 1850 : la température moyenne mondiale a augmenté d'environ 1,2~$^\circ$C ;
+\item la \textbf{concentration de CO$_2$} mesurée à Mauna Loa depuis 1958 (courbe de Keeling) : d'environ 315~ppm à plus de 420~ppm ;
+\item les \textbf{carottes de glace} (bulles d'air anciennes : climat des 800\,000 dernières années) ;
+\item les \textbf{cernes des arbres}, les sédiments, les coraux ;
+\item le recul des \textbf{glaciers}, la diminution de la \textbf{glace de mer} arctique, la hausse du \textbf{niveau des mers} ;
+\item les observations et les \textbf{savoirs traditionnels autochtones} (glace, migrations, saisons).
+\end{itemize}
+\end{aretenir}
+\begin{exemple}[Interpréter un graphique]
+\begin{center}\begin{tikzpicture}\begin{axis}[mmeb,width=9cm,height=4.5cm,xmin=1958,xmax=2025,ymin=300,ymax=430,xlabel={Année},ylabel={CO$_2$ (ppm)},ticklabel style={font=\tiny},xticklabel style={/pgf/number format/1000 sep=}]\addplot[black,line width=1pt,domain=1958:2024,samples=300]{315+0.0123*(x-1958)^2+0.6*(x-1958)+3*sin(360*x)};\end{axis}\end{tikzpicture}\end{center}
+Décris la tendance. Pourquoi la courbe oscille-t-elle chaque année ?
+\rep{30pt}{La concentration augmente de plus en plus vite. Elle oscille parce que la photosynthèse des forêts de l'hémisphère Nord absorbe du CO$_2$ en été et le relâche en hiver.}
+\end{exemple}
+\end{document}
